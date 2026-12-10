@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bugkwchang.twa",
+        "sha256_cert_fingerprints": ["85:DE:6E:06:36:65:44:17:3E:F1:31:47:DC:AE:40:1B:22:33:C5:BE:1E:AA:E1:18:F2:3C:A9:0A:D6:59:FD:0E"]
+      }
+    }]
